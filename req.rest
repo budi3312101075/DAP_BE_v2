@@ -1,0 +1,69 @@
+###
+POST http://localhost:5000/api/v1/login
+Content-Type: application/json
+
+{
+    "username": "Karyawan",
+    "password": "Karyawan"
+}
+
+###
+GET http://localhost:5000/api/v1/getMe
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY0OTk3MDMsImV4cCI6MTc2NjU4NjEwM30.9906HcgxXbEXvWv5HS0F9300yeKUOYBs5W9N9HhYpoQ
+
+###
+GET http://localhost:5000/api/v1/kriteria
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY3MjIxODQsImV4cCI6MTc2NjgwODU4NH0.hPBniatgWda1ZzuajENU9-J7AH1msvl6lrfzcZjd7V0
+
+###
+POST http://localhost:5000/api/v1/kriteria
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY0OTk3MDMsImV4cCI6MTc2NjU4NjEwM30.9906HcgxXbEXvWv5HS0F9300yeKUOYBs5W9N9HhYpoQ
+Content-Type: application/json
+
+{
+      "jenis_bantuan": "Testing",
+      "nominal": 1000,
+      "keterangan": "Testing",
+      "dokumen": "Testing",
+      "batas_waktu": 365,
+      "is_special": 1
+}
+
+###
+PATCH http://localhost:5000/api/v1/kriteria/79
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY0OTk3MDMsImV4cCI6MTc2NjU4NjEwM30.9906HcgxXbEXvWv5HS0F9300yeKUOYBs5W9N9HhYpoQ
+Content-Type: application/json
+
+{
+      "jenis_bantuan": "s",
+      "nominal": 1000,
+      "keterangan": "Testing",
+      "dokumen": "Testing",
+      "batas_waktu": 365,
+      "is_special": 1
+}
+
+###
+DELETE http://localhost:5000/api/v1/kriteria/78
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY0OTk3MDMsImV4cCI6MTc2NjU4NjEwM30.9906HcgxXbEXvWv5HS0F9300yeKUOYBs5W9N9HhYpoQ
+
+###
+GET http://localhost:5000/api/v1/pengajuan
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDEsInVzZXJuYW1lIjoiU3VwZXJBZG1pbiIsIm5hbWEiOiJTdXBlckFkbWluIiwiZW1haWwiOiJwcmF5b2dhYnVkaTY2QGdtYWlsLmNvbSIsInJvbGUiOiJTdXBlckFkbWluIiwibm9fdGVsZXBvbiI6IjA4OTUxOTExMzQ0NCIsImlhdCI6MTc2Njc1ODk5MywiZXhwIjoxNzY2ODQ1MzkzfQ.Ht0tJtKJH--EhF2R_1bhhFjy2Fks5AX-R_Mbm3yT72Q
+
+###
+GET http://localhost:5000/api/v1/plafonPengajuan
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY3MjIxODQsImV4cCI6MTc2NjgwODU4NH0.hPBniatgWda1ZzuajENU9-J7AH1msvl6lrfzcZjd7V0
+
+###
+GET http://localhost:5000/api/v1/keuangan
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NTEsInVzZXJuYW1lIjoiS2FyeWF3YW4iLCJuYW1hIjoiS2FyeWF3YW4iLCJlbWFpbCI6Ikthcnlhd2FuQGdtYWlsLmNvbSIsInJvbGUiOiJLYXJ5YXdhbiIsIm5vX3RlbGVwb24iOiIwODk1MTkxMTM0NDQiLCJpYXQiOjE3NjY3MjIxODQsImV4cCI6MTc2NjgwODU4NH0.hPBniatgWda1ZzuajENU9-J7AH1msvl6lrfzcZjd7V0
+
+###
+GET http://localhost:5000/api/v1/laporan
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDEsInVzZXJuYW1lIjoiU3VwZXJBZG1pbiIsIm5hbWEiOiJTdXBlckFkbWluIiwiZW1haWwiOiJwcmF5b2dhYnVkaTY2QGdtYWlsLmNvbSIsInJvbGUiOiJTdXBlckFkbWluIiwibm9fdGVsZXBvbiI6IjA4OTUxOTExMzQ0NCIsImlhdCI6MTc2NzUzNzc5MCwiZXhwIjoxNzY3NjI0MTkwfQ.-dZ0X6pzck1f_1bYYyDj0DaZz1pAHTHTD_b0fTPsqzM
+
+
+###
+GET http://localhost:5000/api/v1/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NDEsInVzZXJuYW1lIjoiU3VwZXJBZG1pbiIsIm5hbWEiOiJTdXBlckFkbWluIiwiZW1haWwiOiJwcmF5b2dhYnVkaTY2QGdtYWlsLmNvbSIsInJvbGUiOiJTdXBlckFkbWluIiwibm9fdGVsZXBvbiI6IjA4OTUxOTExMzQ0NCIsImlhdCI6MTc2NzI2NjM4MSwiZXhwIjoxNzY3MzUyNzgxfQ.q6Op0GeExkdQC_2Lo0nhSl8YKid1F7-9WM3PlsOd0Ac
