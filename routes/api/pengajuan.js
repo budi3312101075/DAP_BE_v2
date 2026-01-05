@@ -1,7 +1,9 @@
 import express from "express";
 import { privateRoutes } from "../../middleware/private.js";
 import {
+  dataDashboard,
   deletePengajuan,
+  exportLaporanExcel,
   getPengajuan,
   konfirmasiPengajuan,
   laporan,
@@ -24,7 +26,11 @@ router.patch(
   multerTransfer,
   konfirmasiPengajuan
 );
+
 router.delete("/pengajuan/:id", privateRoutes, deletePengajuan);
 router.get("/laporan", privateRoutes, laporan);
+router.get("/exportLaporanExcel/", privateRoutes, exportLaporanExcel);
+
+router.get("/dataDashboard/", privateRoutes, dataDashboard);
 
 export default router;
